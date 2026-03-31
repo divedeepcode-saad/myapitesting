@@ -21,7 +21,7 @@ if (!$conn) {
 if ($_SERVER["REQUEST_METHOD"] !== "POST") {
     echo json_encode([
         "status"  => "error",
-        "message" => "Only POST  dskjds method is allowed"
+        "message" => "Only POST  test method is allowed"
     ]);
     mysqli_close($conn);
     exit();

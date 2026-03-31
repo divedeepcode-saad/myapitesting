@@ -13,7 +13,7 @@ $conn = mysqli_connect($servername, $username, $password, $dbname);
 
 // 4. Check connection
 if (!$conn) {
-    echo json_encode(["error" => "Connection failed: " . mysqli_connect_error()]);
+    echo json_encode(["error" => "Connection hello failed: " . mysqli_connect_error()]);
     exit();
 }
 
